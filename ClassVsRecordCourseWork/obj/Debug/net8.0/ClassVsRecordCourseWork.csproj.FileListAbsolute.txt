@@ -1,0 +1,28 @@
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\bin\Debug\net8.0\ClassVsRecordCourseWork.exe
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\bin\Debug\net8.0\ClassVsRecordCourseWork.deps.json
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\bin\Debug\net8.0\ClassVsRecordCourseWork.runtimeconfig.json
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\bin\Debug\net8.0\ClassVsRecordCourseWork.dll
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\bin\Debug\net8.0\ClassVsRecordCourseWork.pdb
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.AssemblyInfoInputs.cache
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.AssemblyInfo.cs
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.csproj.CoreCompileInputs.cache
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.dll
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\refint\ClassVsRecordCourseWork.dll
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.pdb
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.genruntimeconfig.cache
+C:\Users\VladislavGeorgiev\Downloads\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ref\ClassVsRecordCourseWork.dll
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\bin\Debug\net8.0\ClassVsRecordCourseWork.exe
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\bin\Debug\net8.0\ClassVsRecordCourseWork.deps.json
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\bin\Debug\net8.0\ClassVsRecordCourseWork.runtimeconfig.json
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\bin\Debug\net8.0\ClassVsRecordCourseWork.dll
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\bin\Debug\net8.0\ClassVsRecordCourseWork.pdb
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.GeneratedMSBuildEditorConfig.editorconfig
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.AssemblyInfoInputs.cache
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.AssemblyInfo.cs
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.csproj.CoreCompileInputs.cache
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.dll
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\refint\ClassVsRecordCourseWork.dll
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.pdb
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ClassVsRecordCourseWork.genruntimeconfig.cache
+c:\Users\VladislavGeorgiev\OneDrive - MY Synergy\Desktop\ПС\ClassVsRecordCourseWork_v2\ClassVsRecordCourseWork\obj\Debug\net8.0\ref\ClassVsRecordCourseWork.dll
